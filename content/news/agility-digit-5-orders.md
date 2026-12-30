@@ -13,6 +13,6 @@ Agility Robotics said on December 16 that it has more than $300 million in commi
 
 The fine print matters. The orders depend on contract milestones, product features, and specifications. Agility says they should not be treated as guaranteed revenue.
 
-The company plans to give early customers access in the first half of 2027, with general availability by the end of that year. It also reported $465 million in gross capital, before expenses, tied to its move to the public market. For scale, Agility reported $1.8 million in net sales for 2025.
+The company plans to give early customers access in the first half of 2027, with general availability by the end of that year. It also reported $465 million in gross capital, before expenses, from its [move to the public market](/article/agility-robotics-nasdaq-listing). For scale, Agility reported $1.8 million in net sales for 2025.
 
 The current model is already at work. Digit has moved more than 100,000 totes at a GXO warehouse in Georgia. See our [Digit profile](/robots/agility-digit).
