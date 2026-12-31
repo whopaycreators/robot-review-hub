@@ -23,6 +23,10 @@ def load(sec):
                 if v: x[key]=v
         for k in ('title','dek','date'): assert x.get(k),f'{sec}/{f}: missing {k}'
         assert x['sources'] and all(u.startswith('https://') for _,u in x['sources']),f'{sec}/{f}: every page needs https sources'
+        if x.get('video'):
+            assert re.fullmatch(r'[A-Za-z0-9_-]{11}',x['video']),f'{sec}/{f}: bad video id'
+            assert x.get('video_title') and x.get('video_by'),f'{sec}/{f}: video needs title and credit'
+            assert not re.search(r'[\u2012\u2013\u2014\u2015]| - ',x['video_by']),f'{sec}/{f}: video credit has a dash'
         if sec!='robots': assert x.get('category') in CN and x.get('why'),f'{sec}/{f}: category or why'
         day(x['date']); x['url']=f"/{SEC[sec]}/{x['slug']}"; x['cat']=CN.get(x.get('category'),'Robots'); x['added']=x.get('added',x['date']); out.append(x)
     return sorted(out,key=lambda x:(x['date'],x['added'],x['slug']),reverse=True)
@@ -59,6 +63,10 @@ card=lambda x:story(x).replace('class="story"','class="card"',1)
 rcard=lambda x:f'<a class="card robot-card" href="{x["url"]}">{icon(x)}<div><h3>{e(x["title"])}</h3><span class="muted">{e(x["dek"])}</span><span class="meta">{e(x["price"])}</span></div></a>'
 def head(t,u,l): return f'<div class="section-head"><h2>{e(t)}</h2><a href="{u}">{e(l)}</a></div>'
 def srcbox(x): return '<aside class="source-box"><strong>Sources</strong><ul>'+''.join(f'<li><a href="{e(u)}" rel="noopener noreferrer">{e(n)}</a></li>' for n,u in x['sources'])+'</ul></aside>'
+def video(x):
+    if not x.get('video'): return ''
+    vid=e(x['video']); title=e(x['video_title']); by=e(x['video_by'])
+    return f'<figure class="story-video"><div class="story-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?autoplay=0" title="{title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v={vid}" rel="noopener noreferrer">Video: {by} on YouTube</a></figcaption></figure>'
 def crumbs(a,u,t,p): return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":a,"item":SITE+u},{"@type":"ListItem","position":2,"name":t,"item":SITE+p}]}
 def main():
     shutil.rmtree(OUT,ignore_errors=True); shutil.copytree(os.path.join(ROOT,'static'),OUT)
@@ -69,7 +77,7 @@ def main():
         back={'news':(x['cat'],f"/category/{x['category']}"),'analysis':(x['cat'],f"/category/{x['category']}"),'guides':('Guides','/guides')}[x['sec']]
         ld={"@context":"https://schema.org","@graph":[{"@type":"NewsArticle" if x['sec']=='news' else "Article","headline":x['title'],"description":x['dek'],"datePublished":x['added'],"dateModified":x.get('updated',x['added']),"mainEntityOfPage":SITE+x['url'],"image":[SITE+"/og.jpg"],"author":org,"publisher":org,"articleSection":x['cat']},crumbs(*back,x['title'],x['url'])]}
         label=f'<time datetime="{x["date"]}">{when(x)}</time>' if x['sec']=='news' else f'<span>Updated {day(x.get("updated",x["added"]))}</span>'
-        page(x['url'],x['title'],x['dek'],f'<article class="wrap article{"" if x["sec"]=="news" else " wide-page"}"><a class="kicker" href="{back[1]}">{e(back[0])}</a><h1>{e(x["title"])}</h1><p class="dek">{e(x["dek"])}</p><p class="meta">{label}</p><div class="why"><strong>Why it matters</strong><span>{e(x["why"])}</span></div><div class="prose">{md(x)}</div>{srcbox(x)}</article><section class="wrap more">{head("Read next",back[1],"More")}<div class="card-grid three">{"".join(map(card,same))}</div></section>',ld,'article')
+        page(x['url'],x['title'],x['dek'],f'<article class="wrap article{"" if x["sec"]=="news" else " wide-page"}"><a class="kicker" href="{back[1]}">{e(back[0])}</a><h1>{e(x["title"])}</h1><p class="dek">{e(x["dek"])}</p><p class="meta">{label}</p><div class="why"><strong>Why it matters</strong><span>{e(x["why"])}</span></div>{video(x)}<div class="prose">{md(x)}</div>{srcbox(x)}</article><section class="wrap more">{head("Read next",back[1],"More")}<div class="card-grid three">{"".join(map(card,same))}</div></section>',ld,'article')
     for x in rob:
         rel=[y for y in allp if x['title'].split()[-1].lower() in y['title'].lower() or x['title'].split()[0].lower() in y['title'].lower()][:3] or ana[:3]
         rows=''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a,b in [('Maker',x['maker']),('Type',x['kind']),('Price',x['price']),('Status',x['status'])]+x['specs'])

@@ -7,6 +7,9 @@ added: 2026-12-30
 why: A multi-month factory trial is a harder test than a demo: the robots have to keep working through a full day, not a short clip.
 sources:
 - TechSpot | https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html
+video: dbXW5Tx4H9o
+video_title: One Year of Alpha Wheeled
+video_by: Humanoid
 ---
 Robots from the British company Humanoid are due to start working at two Schaeffler plants in Germany next month, TechSpot reported, citing Reuters. The machines are expected to operate reliably for 16 hours a day over a period of three to six months.
 

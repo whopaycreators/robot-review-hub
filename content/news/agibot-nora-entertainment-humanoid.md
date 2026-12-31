@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Humanoid makers are testing whether a machine built to perform, rather than to lift boxes, can become a product people will pay for.
 sources:
 - TechNode | https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/
+video: zk4wZCeGGFo
+video_title: AGIBOT Unveils NORA, a Hyper Humanoid Robot Built to Perform and Interact with Audiences
+video_by: AGIBOT
 ---
 AgiBot unveiled NORA on December 29, a humanoid the company describes as a concept for entertainment and retail. TechNode reported that NORA stands 174 centimeters tall, weighs 49 kilograms, and has 103 degrees of freedom. AgiBot says a commercial version is expected in 2027.
 

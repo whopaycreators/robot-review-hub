@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Robot foundation models are attracting the largest checks in the field, because whoever supplies the software brain can sit inside many different machines.
 sources:
 - SiliconANGLE | https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/
+video: 4-RioE5w_tM
+video_title: Pi 1: Expanding the Horizon of Physical Autonomy
+video_by: Physical Intelligence
 ---
 Physical Intelligence introduced a new robot model, called Pi 1, on December 16. SiliconANGLE reported that the San Francisco company raised $1.5 billion the same day, bringing its total funding to about $3.5 billion, and that the round was led by Avenir and Lux Capital.
 

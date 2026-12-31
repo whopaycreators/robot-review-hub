@@ -7,6 +7,9 @@ added: 2026-12-30
 why: A consumer humanoid leaving the pre-order stage is a real test of whether these robots can do useful work in ordinary homes.
 sources:
 - Humanoids Daily | https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027
+video: 8HwGn8u5sww
+video_title: NEO Friends and Family Delivery
+video_by: 1X
 ---
 1X said on December 29 that it has delivered its first NEO humanoid robots. The first units went to friends and family of the company who held pre-orders, and deliveries started in the San Francisco Bay Area. 1X has not said how many robots it has handed over.
 

@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Factory output is rising quickly, but a production count is not the same as robots working on customer floors.
 sources:
 - Humanoids Daily | https://www.humanoidsdaily.com/news/ubtech-5000th-industrial-humanoid-robot
+video: yUBKQjAAqyM
+video_title: UBTECH hits a 5,000 unit industrial humanoid robot milestone
+video_by: UBTECH Robotics
 ---
 UBTECH has built its 5,000th industrial humanoid, Humanoids Daily reported, citing the company's announcement. The milestone robot, a Walker S3, came off the line on December 26 at UBTECH's factory in Liuzhou. That is exactly one year after the company marked its 1,000th unit.
 

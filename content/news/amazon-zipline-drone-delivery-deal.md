@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Amazon using an outside drone operator is a shift from a Prime Air-only strategy, and it could put drone delivery in more neighborhoods.
 sources:
 - Amazon | https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement
+video: airEzThGlx8
+video_title: How Zipline Delivers with Platform 2
+video_by: Zipline
 ---
 Amazon said on December 18 that it has signed an agreement with Zipline to deliver orders by drone, mostly for the Amazon Now 30-minute service, starting in 2027. Zipline will primarily fly from Amazon Now sites and select Same-Day Delivery sites.
 

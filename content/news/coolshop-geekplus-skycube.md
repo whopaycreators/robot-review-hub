@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Pallet storage and piece picking are often separate systems. Combining them is a bet that one building can hold more goods and still ship faster.
 sources:
 - Logistics Matters | https://www.logisticsmatters.co.uk/news/coolshop-installs-europes-first-geekplus-skycube-pallet-to-person-system/
+video: DT9MW2YDR-o
+video_title: Geekplus launches Pallet to Person solution
+video_by: Geekplus Logistics and Warehouse Automation
 ---
 Danish e-commerce retailer Coolshop is set to become the first company in Europe to operate Geekplus's SkyCube pallet-to-person system, Logistics Matters reported on December 23. The project is being delivered with Geekplus partner STL.
 
