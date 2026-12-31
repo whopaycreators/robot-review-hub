@@ -40,7 +40,7 @@ def md(x):
     h=markdown.markdown(x['body'],extensions=['tables','sane_lists'])
     h=re.sub(r'<table>(.*?)</table>',lambda m:f'<div class="table{" wide" if m.group(1).split("</tr>")[0].count("<th>")>3 else ""}"><table>{m.group(1)}</table></div>',h,flags=re.S)
     return h.replace('<p>{{chart}}</p>',CHART.get(x.get('chart'),''))
-NAV=[('/latest','Latest'),('/robots','Robots')]+[(f'/category/{c}',n) for c,n,_ in CATS if c!='reviews']+[('/guides','Guides')]
+NAV=[('/latest','Latest'),('/robots','Robots')]+[(f'/category/{c}',n) for c,n,_ in CATS]
 def page(path,title,desc,main,ld=None,typ='website',index=True):
     links=''.join(f'<a href="{u}">{e(n)}</a>' for u,n in NAV); url=SITE+('' if path=='/' else path)
     full=title if path=='/' else f'{title} · {NAME}'
