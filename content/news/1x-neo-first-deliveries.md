@@ -2,7 +2,6 @@
 title: 1X starts delivering NEO, beginning with a small first group
 dek: The home humanoid is reaching early owners in the Bay Area. Developers wait until 2027, and most pre-order holders still have no date.
 category: humanoids
-lead: yes
 date: 2026-12-29
 added: 2026-12-30
 why: A consumer humanoid leaving the pre-order stage is a real test of whether these robots can do useful work in ordinary homes.
