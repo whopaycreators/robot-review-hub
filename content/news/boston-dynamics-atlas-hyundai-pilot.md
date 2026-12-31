@@ -7,6 +7,9 @@ added: 2026-12-30
 why: A high completion rate in a real plant is progress. The remaining gap is speed and how often a person still has to step in.
 sources:
 - The Robot Report | https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/
+video: icy5PYYiqi8
+video_title: Atlas Doing End to End Work at HMGMA
+video_by: Boston Dynamics
 ---
 Boston Dynamics' Atlas humanoid completed 98 percent of an end-to-end parts-sequencing trial at Hyundai's Georgia plant during a week-long test, The Robot Report reported. The robot read factory orders, picked and scanned parts, loaded dollies, and paused when workers came near.
 

@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Robotaxi competition is now a question of fleet size, city count, and paid rides, not only of demo videos.
 sources:
 - Waymo | https://waymo.com/blog/2026/12/2026-year-in-review/
+video: 4EfGhVWWTGE
+video_title: In 2026, we brought fully autonomous transportation to millions more people across the country.
+video_by: Waymo
 ---
 Waymo said on December 22 that it grew commercial service from five major U.S. cities to 15 during 2026. The company named Dallas, Denver, Houston, Las Vegas, Miami, Nashville, Orlando, San Antonio, San Diego, and Tampa among the places added to its network.
 
