@@ -15,6 +15,9 @@ specs:
 sources:
 - Boston Dynamics | https://bostondynamics.com/products/spot/
 - ShareBot price check | https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026
+video: wlkCQXHEgjA
+video_title: Spot Launch
+video_by: Boston Dynamics
 ---
 Spot walks through factories, power sites, and construction projects with cameras and sensors on its back. It reads gauges, looks for problems, and goes where it is unsafe to send people.
 

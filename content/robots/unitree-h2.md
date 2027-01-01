@@ -14,6 +14,9 @@ specs:
 - Warranty | 8 months
 sources:
 - Unitree | https://www.unitree.com/H2
+video: eUdBIFkMh-M
+video_title: Unitree Introducing Unitree H2 Destiny Awakening
+video_by: Unitree Robotics
 ---
 The H2 is Unitree's adult-size humanoid. Its public price is far below what industrial makers charge, though it is a different kind of product.
 

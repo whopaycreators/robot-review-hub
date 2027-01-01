@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Most useful chores take minutes, not seconds. How long a robot can stay on task may matter more than any single trick.
 sources:
 - Physical Intelligence | https://www.pi.website/blog/pi1
+video: 4-RioE5w_tM
+video_title: Pi 1 Expanding the Horizon of Physical Autonomy
+video_by: Physical Intelligence
 ---
 Physical Intelligence has published details of π1, a general-purpose model for controlling robots. Its main claim is about time.
 

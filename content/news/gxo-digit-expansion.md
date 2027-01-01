@@ -7,6 +7,9 @@ added: 2026-12-30
 why: GXO is one of the most experienced humanoid customers, so its view on payback carries weight.
 sources:
 - The Robot Report | https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/
+video: NgYo-Wd0E_U
+video_title: Digit Gets to Work at GXO
+video_by: Agility
 ---
 Logistics company GXO is expanding its use of Digit, the warehouse humanoid from Agility Robotics. Two more U.S. sites are due to start in early 2027 with the current Digit 4. GXO plans to move to Digit 5 when it goes on sale.
 

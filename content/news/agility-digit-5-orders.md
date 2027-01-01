@@ -8,6 +8,9 @@ why: A conditional order, a trial and paid work are three different things. Huma
 sources:
 - Panabee | https://www.panabee.com/news/agility-robotics-reports-more-than-300-million-in-committed-digit-5-orders
 - The Robot Report | https://www.therobotreport.com/agilitys-digit-5-humanoid-has-new-legs-batteries-safety-upgrades/
+video: oyq9BOwK5XI
+video_title: Introducing Digit 5
+video_by: Agility
 ---
 Agility Robotics said on December 16 that it has more than $300 million in committed, multi-year orders for Digit 5, its next warehouse humanoid.
 

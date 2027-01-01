@@ -7,6 +7,9 @@ added: 2026-12-30
 why: A private sale tests whether Tesla can sell a robotaxi as a product, while federal regulators are still examining how the vehicle was certified.
 sources:
 - TechCrunch | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
+video: Qfj4urMF8CU
+video_title: Cybercab The Future is Autonomous
+video_by: Tesla
 ---
 Tesla delivered its first Cybercab to an external customer on December 23, TechCrunch reported, citing a post by the company's CEO. The buyer was identified as the founder of the Tesla Owners Club of Austin.
 

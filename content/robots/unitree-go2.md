@@ -14,6 +14,9 @@ specs:
 - Warranty | 6 months (AIR), 12 months (others)
 sources:
 - Unitree | https://www.unitree.com/go2
+video: 6zPvT0ig1VM
+video_title: Introducing Unitree Go2
+video_by: Unitree Robotics
 ---
 Every Go2 comes with a laser scanner for seeing in 3D and a wide-angle camera. The AIR climbs steps of about 15 centimeters, a little lower than the others.
 

@@ -15,6 +15,9 @@ specs:
 sources:
 - 1X | https://www.1x.tech/neo
 - Humanoids Daily | https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027
+video: 8HwGn8u5sww
+video_title: NEO Friends and Family Delivery
+video_by: 1X
 ---
 NEO is soft-bodied, light for its size, and meant for chores. 1X delivered the first ones in late December 2026, starting around San Francisco.
 

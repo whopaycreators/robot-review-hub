@@ -15,6 +15,9 @@ sources:
 - AGIBOT A3 | https://agibot.com/products/A3
 - AGIBOT on 15,000 robots | https://agibot.com/article/231/detail/82.html
 - Counterpoint Research | https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service
+video: hZ3naA_5010
+video_title: AGIBOT A2 Your Next Gen Interactive Service Partner
+video_by: AGIBOT
 ---
 AGIBOT makes several human-style robots. The A3 is aimed at performances, visitor guides, and research. Other models target factories and smaller spaces.
 

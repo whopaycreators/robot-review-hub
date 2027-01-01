@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Zoox builds its own steering-wheel-free vehicle, so permits matter as much as the technology.
 sources:
 - The Inference | https://theinference.org/article/zoox-adds-eight-san-francisco-neighborhoods-and-keeps-every-ride-free
+video: 2sGf_3cAwjA
+video_title: Zoox on the streets of San Francisco
+video_by: Zoox
 ---
 Amazon's Zoox added eight San Francisco neighborhoods on December 11, from the Presidio to Bernal Heights. Rides run from 7 a.m. to 2 a.m. every day.
 

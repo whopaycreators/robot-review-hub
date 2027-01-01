@@ -13,6 +13,9 @@ specs:
 - Joints | 23, up to 43 on the EDU version
 sources:
 - Unitree | https://www.unitree.com/en/mobile/g1
+video: GzX1qOIO1bE
+video_title: Unitree Introducing Unitree G1 Humanoid Agent
+video_by: Unitree Robotics
 ---
 The G1 folds down to 69 centimeters, which makes it easy to move around. Developers like it because it costs far less than most research humanoids.
 

@@ -13,6 +13,9 @@ specs:
 - Movement | Wheels
 sources:
 - BMW Group | https://bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html
+video: ytPGe63TtOg
+video_title: It's time for AEON
+video_by: Hexagon
 ---
 AEON is BMW's first humanoid pilot in Europe. It brings materials to the line, and BMW plans to use it for battery assembly and making parts.
 

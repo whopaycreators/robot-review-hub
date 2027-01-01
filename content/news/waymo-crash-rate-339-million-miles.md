@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Raw crash counts make the biggest fleet look worst. Crashes per mile is the fairer comparison.
 sources:
 - EVwire | https://evwire.com/p/waymo-84-percent-fewer-injury-crashes-human-drivers-nhtsa-data
+video: ETeQPZocuE8
+video_title: Waymo's Approach to Building a Safe Waymo Driver
+video_by: Waymo
 ---
 Waymo's safety data now covers 339.1 million driverless miles. The company reports 84 percent fewer crashes with injuries than human drivers over the same distance.
 

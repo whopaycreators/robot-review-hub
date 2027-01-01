@@ -16,6 +16,9 @@ sources:
 - The Robot Report on GXO | https://www.therobotreport.com/agility-gxo-logistics-plan-expanded-deployment-digit-humanoid/
 - Agility on Toyota Canada | https://agilityrobotics.com/content/agility-robotics-announces-commercial-agreement-with-toyota-motor-manufacturing-canada
 - SEC filing | https://www.sec.gov/Archives/edgar/data/0002074973/000121390026105334/ea0297114-05.htm
+video: oyq9BOwK5XI
+video_title: Introducing Digit 5
+video_by: Agility
 ---
 Digit moves plastic totes and other containers around warehouses. It is not built to look human for its own sake. The point is to fit into buildings designed for people.
 

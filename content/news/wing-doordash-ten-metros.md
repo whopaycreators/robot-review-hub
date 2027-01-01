@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Drone delivery is moving from test towns to big metro areas, one neighborhood at a time.
 sources:
 - DoorDash | https://about.doordash.com/en-us/news/doordash-and-wing-expand-in-2027
+video: RuLccnP7dP0
+video_title: Wing and DoorDash Expand Drone Delivery Partnership to the U.S.
+video_by: Wing
 ---
 Wing and DoorDash said on December 7 that they plan to offer drone delivery in 50 communities across 10 metro areas in 2027.
 

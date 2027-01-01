@@ -15,6 +15,9 @@ specs:
 sources:
 - Humanoids Daily | https://www.humanoidsdaily.com/news/ubtech-unveils-walker-s3-industrial-humanoid
 - Counterpoint Research | https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-top-16000-units-in-q3-2026-as-service
+video: OLpTkDL8pqE
+video_title: UBTECH New Generation Humanoid Robot Walker S3
+video_by: UBTECH Robotics
 ---
 The Walker S3 is lighter than the model before it and built for shift work. Two battery packs let it keep going while one is changed.
 

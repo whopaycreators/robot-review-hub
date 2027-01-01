@@ -15,6 +15,9 @@ specs:
 sources:
 - TechCrunch | https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/
 - Humanoids Daily | https://www.humanoidsdaily.com/news/tesla-reveals-optimus-gen-3-video-soccer
+video: QdqXwaX1sqg
+video_title: Optimus Gen 3
+video_by: Tesla
 ---
 Tesla started making what it calls its first production-quality Optimus robots in October 2026. Elon Musk said the ramp would be slow, and that the AI needs more work before the robot is useful for open-ended tasks.
 
