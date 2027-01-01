@@ -2,7 +2,6 @@
 title: No Waymo rides in the Bay Area or Los Angeles on New Year's Eve
 dek: Storms have stopped the robotaxis in both markets. The company will look at restarting on January 1, but that date is not firm.
 category: autonomous-vehicles
-lead: yes
 date: 2026-12-30
 added: 2026-12-31
 why: Bad weather can still take a whole robotaxi service off the road, so riders need a backup plan on busy nights.
