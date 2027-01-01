@@ -11,3 +11,4 @@ Commit as: `git -c user.name="Robot Review Hub" -c user.email="robotreviewhub@us
 6. When news changes a robot profile, guide, or price, update that page and set `updated: YYYY-MM-DD` in its header.
 7. `lead: yes` puts a story at the top of the home page. Remove it from the old one.
 8. Run `python3 build.py` (needs `pip install markdown`). It stops on broken links or missing sources. Commit `content/` and `docs/` together and push to `main`. The site updates in a few minutes.
+9. Optional picture: put a 1600x900 JPG in `static/img/` and add `image`, `image_alt` and `image_by` to the story header. Label anything that is not a real photo as an illustration. It also becomes the share preview.

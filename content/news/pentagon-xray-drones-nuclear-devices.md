@@ -11,6 +11,9 @@ sources:
 - Defense News | https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
 - DroneXL | https://dronexl.co/2026/12/30/pentagon-dtra-x-ray-drones-inspect-nuclear-bombs-sbir/
 - SOFX | https://www.sofx.com/dtra-seeks-paired-drones-to-x-ray-suspected-wmd-devices-read-fuses-from-3-miles-off/
+image: pentagon-xray-drones.jpg
+image_alt: Illustration of two drones on either side of a metal container in a desert, with a blue beam showing the parts inside
+image_by: Illustration. These drones have not been built.
 ---
 The Pentagon is asking small companies to design drones that can look inside a suspected nuclear, chemical or biological weapon without moving it. The request comes from the Defense Threat Reduction Agency, and Defense News reported on it on December 29.
 
