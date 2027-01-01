@@ -15,6 +15,9 @@ specs:
 sources:
 - Boston Dynamics | https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/
 - Robotics Tomorrow | https://www.roboticstomorrow.com/news/2026/09/21/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/27129/
+video: 29ECwExc-_M
+video_title: All New Atlas
+video_by: Boston Dynamics
 ---
 This is the product version of the robot known for backflips. Boston Dynamics introduced it in January 2026 for factory work, and it can lift more than most humanoids on this site.
 

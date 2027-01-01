@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Factory floors are flat. Wheels are simpler and steadier than legs there.
 sources:
 - BMW Group | https://bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html
+video: RTuovEBewkA
+video_title: Can a humanoid robot be integrated under real industrial conditions
+video_by: BMW Group
 ---
 BMW is testing a humanoid robot called AEON at its plant in Leipzig, Germany. It is made by Hexagon Robotics, and it has wheels where you would expect feet.
 

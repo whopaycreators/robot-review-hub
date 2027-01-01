@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Commercial cleaning has steady demand and clear tasks, so it is one of the more practical robot markets.
 sources:
 - Robotico, citing The Business Times | https://robotico.market/news/lionsbot-reportedly-raises-84-4m-for-cleaning-robotics-and-physical-ai
+video: HSt898N_Auw
+video_title: LionsBot Product Video
+video_by: LionsBot International
 ---
 LionsBot, a Singapore company that makes floor-cleaning robots, has reportedly raised US$84.4 million. Germany's Freudenberg Group led the round, according to a report that cites The Business Times. LionsBot had originally aimed for about $50 million.
 

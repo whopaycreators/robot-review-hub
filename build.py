@@ -25,8 +25,9 @@ def load(sec):
         assert x['sources'] and all(u.startswith('https://') for _,u in x['sources']),f'{sec}/{f}: every page needs https sources'
         if x.get('video'):
             assert re.fullmatch(r'[A-Za-z0-9_-]{11}',x['video']),f'{sec}/{f}: bad video id'
-            assert x.get('video_title') and x.get('video_by'),f'{sec}/{f}: video needs title and credit'
-            assert not re.search(r'[\u2012\u2013\u2014\u2015]| - ',x['video_by']),f'{sec}/{f}: video credit has a dash'
+            assert x.get('video_title') and (x.get('video_by') or x.get('video_credit')),f'{sec}/{f}: video needs title and credit'
+            credit=x.get('video_credit') or x.get('video_by','')
+            assert not re.search(r'[\u2012\u2013\u2014\u2015]| - ',credit),f'{sec}/{f}: video credit has a dash'
         if x.get('image'):
             assert re.fullmatch(r'[a-z0-9-]+\.jpg',x['image']) and os.path.exists(os.path.join(ROOT,'static','img',x['image'])),f'{sec}/{f}: image file missing in static/img'
             assert x.get('image_alt') and x.get('image_by'),f'{sec}/{f}: image needs image_alt and image_by'
@@ -73,8 +74,9 @@ def image(x):
     return f'<figure class="story-image"><img src="/img/{e(x["image"])}" alt="{e(x["image_alt"])}" width="1600" height="900"><figcaption>{e(x["image_by"])}</figcaption></figure>'
 def video(x):
     if not x.get('video'): return ''
-    vid=e(x['video']); title=e(x['video_title']); by=e(x['video_by'])
-    return f'<figure class="story-video"><div class="story-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?autoplay=0" title="{title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v={vid}" rel="noopener noreferrer">Video: {by} on YouTube</a></figcaption></figure>'
+    vid=e(x['video']); title=e(x['video_title'])
+    credit=e(x['video_credit']) if x.get('video_credit') else f"Video: {e(x['video_by'])} on YouTube"
+    return f'<figure class="story-video"><div class="story-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?autoplay=0" title="{title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v={vid}" rel="noopener noreferrer">{credit}</a></figcaption></figure>'
 def crumbs(a,u,t,p): return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":a,"item":SITE+u},{"@type":"ListItem","position":2,"name":t,"item":SITE+p}]}
 def main():
     shutil.rmtree(OUT,ignore_errors=True); shutil.copytree(os.path.join(ROOT,'static'),OUT)
@@ -89,7 +91,7 @@ def main():
     for x in rob:
         rel=[y for y in allp if x['title'].split()[-1].lower() in y['title'].lower() or x['title'].split()[0].lower() in y['title'].lower()][:3] or ana[:3]
         rows=''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a,b in [('Maker',x['maker']),('Type',x['kind']),('Price',x['price']),('Status',x['status'])]+x['specs'])
-        page(x['url'],x['title']+': price, specs and what it can do',x['dek'],f'<article class="wrap article"><a class="kicker" href="/robots">Robot profiles</a><div class="robot-head"><h1>{e(x["title"])}</h1>{icon(x)}</div><p class="dek">{e(x["dek"])}</p><p class="meta"><span>Checked {day(x.get("updated",x["date"]))}</span></p><div class="table specs"><table>{rows}</table></div><div class="prose">{md(x)}</div>{srcbox(x)}</article><section class="wrap more">{head("Related","/latest","All stories")}<div class="card-grid three">{"".join(map(card,rel))}</div></section>',{"@context":"https://schema.org",**crumbs('Robot profiles','/robots',x['title'],x['url'])},'article')
+        page(x['url'],x['title']+': price, specs and what it can do',x['dek'],f'<article class="wrap article"><a class="kicker" href="/robots">Robot profiles</a><div class="robot-head"><h1>{e(x["title"])}</h1>{icon(x)}</div><p class="dek">{e(x["dek"])}</p><p class="meta"><span>Checked {day(x.get("updated",x["date"]))}</span></p><div class="table specs"><table>{rows}</table></div>{video(x)}<div class="prose">{md(x)}</div>{srcbox(x)}</article><section class="wrap more">{head("Related","/latest","All stories")}<div class="card-grid three">{"".join(map(card,rel))}</div></section>',{"@context":"https://schema.org",**crumbs('Robot profiles','/robots',x['title'],x['url'])},'article')
     for c,n,d in CATS:
         xs=[x for x in allp if x['category']==c or (c=='reviews' and x['sec']=='guides')]
         page(f'/category/{c}',n,d,f'<div class="wrap page"><h1>{e(n)}</h1><p class="dek">{e(d)}</p><div class="feed">{"".join(map(story,xs))}</div></div>')

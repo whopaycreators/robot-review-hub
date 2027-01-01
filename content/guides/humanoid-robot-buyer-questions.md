@@ -9,6 +9,9 @@ sources:
 - Agility Robotics SEC filing | https://www.sec.gov/Archives/edgar/data/0002074973/000121390026105334/ea0297114-05.htm
 - BMW Group | https://bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html
 - ISO draft 25785-1 | https://www.iso.org/standard/91469.html
+video: _YG7tZyQSWE
+video_title: Under the Armor Inside the humanoid brain and vision system
+video_credit: Concept video. AI-generated illustration, not a real product.
 ---
 1. **What exact task will it do here, and how fast?** Compare it with a person and with a simpler machine.
 2. **How was that measured?** Ask how many shifts, how many tries, and who approved the finished work.

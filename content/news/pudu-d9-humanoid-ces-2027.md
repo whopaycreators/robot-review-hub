@@ -7,6 +7,9 @@ added: 2026-12-30
 why: Pudu already has customers for simple service robots. That gives it a different starting point from humanoid startups.
 sources:
 - Robotics & Automation News | https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/
+video: gd5DdfJX_RM
+video_title: PUDU D9 The First Full sized Bipedal Humanoid Robot
+video_by: Pudu Robotics
 ---
 Pudu Robotics plans to show two new human-style machines in Las Vegas in January.
 

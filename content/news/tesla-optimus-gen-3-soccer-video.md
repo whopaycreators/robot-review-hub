@@ -11,6 +11,9 @@ sources:
 - EV | https://eletric-vehicles.com/tesla/tesla-unveils-optimus-gen-3-in-video-says-robots-are-fully-autonomous/
 - Tesla North | https://teslanorth.com/2026/12/31/tesla-optimus-gen-3-video-soccer/
 - Interesting Engineering | https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer
+video: QdqXwaX1sqg
+video_title: Optimus Gen 3
+video_by: Tesla
 ---
 Tesla gave the public its first look at Optimus Gen 3 on December 31, in video posted on X. Two of the humanoid robots play one-on-one soccer outdoors. In other scenes, a pair carries a sofa, and robots move groceries from shelves into trays.
 

@@ -12,6 +12,9 @@ sources:
 - Unitree H2 | https://www.unitree.com/H2
 - ShareBot price check, December 2026 | https://blog.sharebot.ai/posts/robots-you-can-buy-or-rent-us-2026
 - Humanoids Daily on NEO | https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027
+video: lUR1d-JgGhQ
+video_title: How a Humanoid Robot Hears Direction
+video_credit: Concept video. AI-generated illustration, not a real product.
 ---
 Prices are from the makers' pages or a December 2026 price check. Tax and shipping are extra. We have not tested these robots.
 

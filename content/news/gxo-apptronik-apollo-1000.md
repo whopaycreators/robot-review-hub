@@ -7,6 +7,9 @@ added: 2026-12-30
 why: The headline number is a ceiling, not an order.
 sources:
 - DC Velocity | https://www.dcvelocity.com/material-handling/robotics/gxo-could-deploy-1000-apptronik-humanoid-robots-over-four-years
+video: 2QAcz8IUh2A
+video_title: GXO and Apptronik
+video_by: GXO
 ---
 GXO Logistics has signed a letter of intent with Apptronik that could bring up to 1,000 Apollo humanoid robots into its warehouses over four years.
 

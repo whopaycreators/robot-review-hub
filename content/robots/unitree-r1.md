@@ -14,6 +14,9 @@ specs:
 - Warranty | 6 months (AIR), 8 months (R1)
 sources:
 - Unitree | https://www.unitree.com/R1
+video: mTMYfVD4zCw
+video_title: Unitree R1 Price from $4,900
+video_by: Unitree Robotics
 ---
 The R1 walks, balances, and moves athletically. It is a machine for learning, shows, and hobbyists, not a home helper.
 

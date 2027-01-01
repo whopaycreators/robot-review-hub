@@ -19,6 +19,9 @@ sources:
 - Figure | https://www.figure.ai/news/f-03-at-bmw
 - BMW Group | https://newsroom.bmwgroup.com/global/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg
 - BMW Group on Figure 02 results | https://bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html
+video: tv90GFM9RAo
+video_title: F.03 at BMW
+video_by: Figure
 ---
 Figure 03 is learning a harder job than the robot it replaced. The earlier Figure 02 picked up metal parts from fixed spots. Figure 03 has to sort parts that arrive in different positions and load them onto a cart.
 
