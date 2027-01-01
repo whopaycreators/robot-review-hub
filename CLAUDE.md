@@ -1,6 +1,6 @@
 # Robot Review Hub: how to add stories
 
-Public repository. Never write the owner's name, email, address, or the names of any of his other businesses in any file or commit. One exception, by the owner's decision on 2026-12-31: the NEEDRIX link in the footer and on the About page stays. Do not add NEEDRIX to stories.
+Public repository. Never write the owner's name, email, address, or the names of any of his other businesses in any file or commit. One exception, by the owner's decision on 2026-12-31: the NEEDRIX links in the footer, on the About and Privacy pages, and in the newsletter and report band above the footer stay. Do not add NEEDRIX to stories.
 Commit as: `git -c user.name="Robot Review Hub" -c user.email="robotreviewhub@users.noreply.github.com" commit`.
 
 1. Add `content/news/<slug>.md`, copying the header layout of an existing story. `date` is when the news happened, `added` is today.
