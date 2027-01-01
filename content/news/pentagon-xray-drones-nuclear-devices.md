@@ -2,7 +2,6 @@
 title: The Pentagon wants drones that can X-ray a suspected nuclear bomb
 dek: One drone would carry the X-ray source and another the detector, so nobody has to walk up to the device. No such drone exists yet.
 category: drones
-lead: yes
 date: 2026-12-29
 added: 2027-01-01
 why: Checking a suspected weapon today means people working close to it. Drones could do that part of the job from a distance.
