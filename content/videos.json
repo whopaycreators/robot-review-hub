@@ -1,0 +1,446 @@
+{
+  "home": [
+    "wqJvbWbRcpk",
+    "LBAOxETOE70",
+    "icy5PYYiqi8",
+    "NgYo-Wd0E_U",
+    "6zPvT0ig1VM",
+    "lg-OQwfREYc"
+  ],
+  "videos": [
+    {
+      "id": "wqJvbWbRcpk",
+      "title": "LUCE robot dog and BOB concierge",
+      "channel": "INNOVATECH",
+      "slugs": [
+        "innovatech-robot-dog-bob-ces-2027"
+      ],
+      "all": [
+        "innovatech"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "lg-OQwfREYc",
+      "title": "PUDU TOMO self sharpening robot mower",
+      "channel": "PUDU Home",
+      "slugs": [
+        "pudu-tomo-s-robot-mower"
+      ],
+      "all": [
+        "tomo"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "qgGH6Vk8nY8",
+      "title": "Stretch unloading trailers at DHL",
+      "channel": "Boston Dynamics",
+      "slugs": [
+        "dhl-adaptive-warehouse-robots"
+      ],
+      "all": [
+        "dhl",
+        "stretch"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "uTn1aLz9hhA",
+      "title": "Prime Air drone delivery",
+      "channel": "amazon",
+      "slugs": [
+        "amazon-bondurant-iowa-drone-delivery"
+      ],
+      "all": [
+        "prime air"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "XWJdPNFD1h8",
+      "title": "Agility Robotics company overview",
+      "channel": "Agility",
+      "slugs": [
+        "agility-robotics-nasdaq-listing"
+      ],
+      "all": [
+        "agility",
+        "nasdaq"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "LBAOxETOE70",
+      "title": "Figure robots practicing household tasks",
+      "channel": "Figure",
+      "slugs": [],
+      "all": [
+        "figure",
+        "loop"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "icy5PYYiqi8",
+      "title": "Atlas doing parts work at Hyundai",
+      "channel": "Boston Dynamics",
+      "slugs": [],
+      "all": [
+        "atlas",
+        "hmgma"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "NgYo-Wd0E_U",
+      "title": "Digit working at GXO",
+      "channel": "Agility",
+      "slugs": [],
+      "all": [
+        "digit",
+        "gxo"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "6zPvT0ig1VM",
+      "title": "Unitree Go2 robot dog",
+      "channel": "Unitree Robotics",
+      "slugs": [],
+      "all": [
+        "unitree go2"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "8HwGn8u5sww",
+      "title": "NEO friends and family delivery",
+      "channel": "1X",
+      "slugs": [],
+      "all": [
+        "neo"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "zk4wZCeGGFo",
+      "title": "AGIBOT NORA humanoid",
+      "channel": "AGIBOT",
+      "slugs": [],
+      "all": [
+        "nora"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "oyq9BOwK5XI",
+      "title": "Introducing Digit 5",
+      "channel": "Agility",
+      "slugs": [],
+      "all": [
+        "digit 5"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "K1ng1XF7EvM",
+      "title": "Anyware robots unloading and palletizing",
+      "channel": "Anyware Robotics",
+      "slugs": [],
+      "all": [
+        "anyware"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "yUBKQjAAqyM",
+      "title": "UBTECH industrial humanoid milestone",
+      "channel": "UBTECH Robotics",
+      "slugs": [],
+      "all": [
+        "ubtech"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "dbXW5Tx4H9o",
+      "title": "Humanoid wheeled factory robot",
+      "channel": "Humanoid",
+      "slugs": [],
+      "all": [
+        "schaeffler"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "DT9MW2YDR-o",
+      "title": "Geekplus pallet to person",
+      "channel": "Geekplus",
+      "slugs": [],
+      "all": [
+        "geekplus"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "4EfGhVWWTGE",
+      "title": "Waymo rides in more cities",
+      "channel": "Waymo",
+      "slugs": [],
+      "all": [
+        "waymo"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "airEzThGlx8",
+      "title": "Zipline Platform 2 delivery",
+      "channel": "Zipline",
+      "slugs": [],
+      "all": [
+        "zipline"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "4-RioE5w_tM",
+      "title": "Physical Intelligence Pi model on robots",
+      "channel": "Physical Intelligence",
+      "slugs": [],
+      "all": [
+        "physical intelligence"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "RTuovEBewkA",
+      "title": "Humanoid robot trial at BMW",
+      "channel": "BMW Group",
+      "slugs": [],
+      "all": [
+        "aeon"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "2QAcz8IUh2A",
+      "title": "GXO and Apptronik Apollo",
+      "channel": "GXO",
+      "slugs": [],
+      "all": [
+        "apptronik"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "HSt898N_Auw",
+      "title": "LionsBot cleaning robots",
+      "channel": "LionsBot International",
+      "slugs": [],
+      "all": [
+        "lionsbot"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "gd5DdfJX_RM",
+      "title": "PUDU D9 humanoid",
+      "channel": "Pudu Robotics",
+      "slugs": [],
+      "all": [
+        "pudu d9"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "RuLccnP7dP0",
+      "title": "Wing and DoorDash drone delivery",
+      "channel": "Wing",
+      "slugs": [],
+      "all": [
+        "doordash"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "2sGf_3cAwjA",
+      "title": "Zoox on San Francisco streets",
+      "channel": "Zoox",
+      "slugs": [],
+      "all": [
+        "zoox"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "Qfj4urMF8CU",
+      "title": "Tesla Cybercab",
+      "channel": "Tesla",
+      "slugs": [],
+      "all": [
+        "cybercab"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "QdqXwaX1sqg",
+      "title": "Tesla Optimus",
+      "channel": "Tesla",
+      "slugs": [],
+      "all": [
+        "optimus"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "ETeQPZocuE8",
+      "title": "How Waymo builds its driver",
+      "channel": "Waymo",
+      "slugs": [],
+      "all": [
+        "waymo",
+        "crash"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "29ECwExc-_M",
+      "title": "All new Atlas",
+      "channel": "Boston Dynamics",
+      "slugs": [],
+      "all": [
+        "atlas"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "wlkCQXHEgjA",
+      "title": "Boston Dynamics Spot",
+      "channel": "Boston Dynamics",
+      "slugs": [],
+      "all": [
+        "spot"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "tv90GFM9RAo",
+      "title": "Figure 03 at BMW",
+      "channel": "Figure",
+      "slugs": [],
+      "all": [
+        "figure 03"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "iPyxwELiD9Q",
+      "title": "Apptronik Apollo 2",
+      "channel": "Apptronik",
+      "slugs": [],
+      "all": [
+        "apollo"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "GzX1qOIO1bE",
+      "title": "Unitree G1 humanoid",
+      "channel": "Unitree Robotics",
+      "slugs": [],
+      "all": [
+        "unitree g1"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "hZ3naA_5010",
+      "title": "AGIBOT A2 service robot",
+      "channel": "AGIBOT",
+      "slugs": [],
+      "all": [
+        "agibot"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "ytPGe63TtOg",
+      "title": "Hexagon AEON",
+      "channel": "Hexagon",
+      "slugs": [],
+      "all": [
+        "hexagon"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "OLpTkDL8pqE",
+      "title": "UBTECH Walker S3",
+      "channel": "UBTECH Robotics",
+      "slugs": [],
+      "all": [
+        "walker"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "eUdBIFkMh-M",
+      "title": "Unitree H2",
+      "channel": "Unitree Robotics",
+      "slugs": [],
+      "all": [
+        "unitree h2"
+      ],
+      "any": [],
+      "attach": true
+    },
+    {
+      "id": "mTMYfVD4zCw",
+      "title": "Unitree R1",
+      "channel": "Unitree Robotics",
+      "slugs": [],
+      "all": [
+        "unitree r1"
+      ],
+      "any": [],
+      "attach": true
+    }
+  ]
+}

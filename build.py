@@ -52,7 +52,16 @@ def md(x):
     h=re.sub(r'<table>(.*?)</table>',lambda m:f'<div class="table{" wide" if m.group(1).split("</tr>")[0].count("<th>")>3 else ""}"><table>{m.group(1)}</table></div>',h,flags=re.S)
     return h.replace('<p>{{chart}}</p>',CHART.get(x.get('chart'),''))
 BAND=f'''<section class="wrap band" aria-label="Newsletter and research"><div><h2>Get the free weekly email</h2><p>AI, robots and crypto research, every Monday, from NEEDRIX, our sister company.</p><form id="signup" novalidate><label class="hp" for="su-email">Email address</label><div class="su-row"><input id="su-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"><button type="submit">Sign up free</button></div><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="su-ok"><input type="checkbox" name="consent" required><span>Yes, email me the free NEEDRIX newsletter. Free, no account needed, unsubscribe any time. My email is never sold or shared.</span></label><p class="su-msg" role="status" aria-live="polite"></p></form></div><div><h2>Who is really leading in humanoid robots?</h2><p>Nine makers compared, what the robots can do today, and what one useful hour of work really costs.</p><p><a class="su-btn" href="https://needrix.com/intelligence/humanoid-robotics-intelligence-report-2026-12">See what&#39;s in the report</a></p><p class="muted">Paid report from NEEDRIX, our sister company. Opens with a $15.99/month membership.</p></div></section>'''
-NAV=[('/latest','Latest'),('/robots','Robots')]+[(f'/category/{c}',n) for c,n,_ in CATS]
+NAV=[('/latest','Latest'),('/videos','Videos'),('/robots','Robots')]+[(f'/category/{c}',n) for c,n,_ in CATS]
+LIB=json.load(open(os.path.join(ROOT,'content','videos.json'),encoding='utf-8'))
+VIDS={v['id']:v for v in LIB['videos']}
+assert len(VIDS)==len(LIB['videos']),'duplicate video id in library'
+assert len(LIB['home'])>=5 and len(set(LIB['home']))==len(LIB['home']),'homepage needs 5 different videos'
+for vid in LIB['home']: assert vid in VIDS,vid
+for v in LIB['videos']:
+    assert re.fullmatch(r'[A-Za-z0-9_-]{11}',v['id']),v['id']
+    assert v.get('title') and v.get('channel')
+    assert not re.search(r'[\u2012\u2013\u2014\u2015]',v['title']+v['channel']),v['id']
 def page(path,title,desc,main,ld=None,typ='website',index=True,img='/og.jpg'):
     links=''.join(f'<a href="{u}">{e(n)}</a>' for u,n in NAV); url=SITE+('' if path=='/' else path)
     full=title if path=='/' else f'{title} · {NAME}'
@@ -80,17 +89,39 @@ def video(x):
     vid=e(x['video']); title=e(x['video_title'])
     credit=e(x['video_credit']) if x.get('video_credit') else f"Video: {e(x['video_by'])} on YouTube"
     return f'<figure class="story-video"><div class="story-video-frame"><iframe src="https://www.youtube-nocookie.com/embed/{vid}?autoplay=0" title="{title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption><a href="https://www.youtube.com/watch?v={vid}" rel="noopener noreferrer">{credit}</a></figcaption></figure>'
+def facade(v):
+    vid=e(v['id']); title=e(v['title']); channel=e(v['channel'])
+    return f'<figure class="video-card"><button class="video-facade" type="button" data-video="{vid}" data-title="{title}" aria-label="Play {title}"><img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="video-play" aria-hidden="true"></span></button><figcaption><strong>{title}</strong><span>{channel}</span><a href="https://www.youtube.com/watch?v={vid}" rel="noopener noreferrer">Watch on YouTube</a></figcaption></figure>'
+USED=set()
+def match_video(x):
+    if x.get('video') or x.get('sec')!='news': return None
+    text=' '.join([x.get('title',''),x.get('dek','')]).lower()
+    best=None; score=0
+    for v in LIB['videos']:
+        if v['id'] in USED and x['slug'] not in v.get('slugs',[]): continue
+        if not v.get('attach') and x['slug'] not in v.get('slugs',[]): continue
+        s=0
+        if x['slug'] in v.get('slugs',[]): s=100
+        elif v.get('attach'):
+            need=v.get('all') or []
+            if need and all(k in text for k in need):
+                s=10+len(need)
+        if s>score: best=v; score=s
+    if best: USED.add(best['id'])
+    return best
 def crumbs(a,u,t,p): return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":a,"item":SITE+u},{"@type":"ListItem","position":2,"name":t,"item":SITE+p}]}
 def main():
     shutil.rmtree(OUT,ignore_errors=True); shutil.copytree(os.path.join(ROOT,'static'),OUT)
     news,ana,gui,rob=[load(s) for s in SEC]; rob.sort(key=lambda x:x['title']); allp=sorted(news+ana+gui,key=lambda x:(x['date'],x['sec']!='news',x['slug']),reverse=True)
+    USED.clear(); USED.update(x['video'] for x in news+rob+gui+ana if x.get('video'))
     org={"@type":"NewsMediaOrganization","name":NAME,"url":SITE,"logo":{"@type":"ImageObject","url":SITE+"/logo.svg"},"sameAs":[XURL]}
     for x in news+ana+gui:
         same=[y for y in allp if y['url']!=x['url'] and y['category']==x['category']][:3]
         back={'news':(x['cat'],f"/category/{x['category']}"),'analysis':(x['cat'],f"/category/{x['category']}"),'guides':('Guides','/guides')}[x['sec']]
         ld={"@context":"https://schema.org","@graph":[{"@type":"NewsArticle" if x['sec']=='news' else "Article","headline":x['title'],"description":x['dek'],"datePublished":x['added'],"dateModified":x.get('updated',x['added']),"mainEntityOfPage":SITE+x['url'],"image":[SITE+(f"/img/{x['image']}" if x.get("image") else "/og.jpg")],"author":org,"publisher":org,"articleSection":x['cat']},crumbs(*back,x['title'],x['url'])]}
         label=f'<time datetime="{x["date"]}">{when(x)}</time>' if x['sec']=='news' else f'<span>Updated {day(x.get("updated",x["added"]))}</span>'
-        page(x['url'],x['title'],x['dek'],f'<article class="wrap article{"" if x["sec"]=="news" else " wide-page"}"><a class="kicker" href="{back[1]}">{e(back[0])}</a><h1>{e(x["title"])}</h1><p class="dek">{e(x["dek"])}</p><p class="meta">{label}</p><div class="why"><strong>Why it matters</strong><span>{e(x["why"])}</span></div>{image(x)}{video(x)}<div class="prose">{md(x)}</div>{srcbox(x)}{FOLLOW if x['sec']=='news' else ''}</article><section class="wrap more">{head("Read next",back[1],"More")}<div class="card-grid three">{"".join(map(card,same))}</div></section>',ld,'article',img=f"/img/{x['image']}" if x.get('image') else '/og.jpg')
+        matched=match_video(x)
+        page(x['url'],x['title'],x['dek'],f'<article class="wrap article{"" if x["sec"]=="news" else " wide-page"}"><a class="kicker" href="{back[1]}">{e(back[0])}</a><h1>{e(x["title"])}</h1><p class="dek">{e(x["dek"])}</p><p class="meta">{label}</p><div class="why"><strong>Why it matters</strong><span>{e(x["why"])}</span></div>{image(x)}{video(x)}{facade(matched) if matched else ""}<div class="prose">{md(x)}</div>{srcbox(x)}{FOLLOW if x['sec']=='news' else ''}</article><section class="wrap more">{head("Read next",back[1],"More")}<div class="card-grid three">{"".join(map(card,same))}</div></section>',ld,'article',img=f"/img/{x['image']}" if x.get('image') else '/og.jpg')
     for x in rob:
         rel=[y for y in allp if x['title'].split()[-1].lower() in y['title'].lower() or x['title'].split()[0].lower() in y['title'].lower()][:3] or ana[:3]
         rows=''.join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a,b in [('Maker',x['maker']),('Type',x['kind']),('Price',x['price']),('Status',x['status'])]+x['specs'])
@@ -99,6 +130,7 @@ def main():
         xs=[x for x in allp if x['category']==c or (c=='reviews' and x['sec']=='guides')]
         page(f'/category/{c}',n,d,f'<div class="wrap page"><h1>{e(n)}</h1><p class="dek">{e(d)}</p><div class="feed">{"".join(map(story,xs))}</div></div>')
     page('/latest','Latest robotics news','Every story, newest first.','<div class="wrap page"><h1>Latest</h1><div class="feed">'+''.join(map(story,allp))+'</div></div>')
+    page('/videos','Robot videos','Official videos of humanoids, robot dogs, warehouse robots, home robots and robotaxis.','<div class="wrap page"><h1>Robot videos</h1><p class="dek">Clips from the companies that build these machines. Press play to watch here.</p><div class="video-grid">'+''.join(facade(v) for v in LIB['videos'])+'</div></div>')
     page('/guides','Robot buyer’s guides','Plain-English help with robot vacuums, mowers, humanoids and robot dogs.','<div class="wrap page"><h1>Buyer’s guides</h1><p class="dek">Based on published tests, public prices and official documents. We say so when we have not tested something ourselves, and so far that is every product here.</p><div class="card-grid">'+''.join(map(card,gui))+'</div></div>')
     page('/robots','Robot profiles','Price, specs, and what each robot has been shown to do.','<div class="wrap page"><h1>Robot profiles</h1><p class="dek">What it costs, where it works, and what is still unknown.</p><div class="card-grid">'+''.join(map(rcard,rob))+f'</div><section class="section">{head("How we compare them","/category/humanoids","More")}<div class="card-grid">'+''.join(map(card,[a for a in ana if a['slug'] in('who-is-leading-humanoid-robots','how-to-read-robot-claims')]))+'</div></section></div>')
     prow=lambda x:f'<tr><td><a href="{x["url"]}">{e(x["title"])}</a></td><td>{e(x["price"])}</td></tr>'
@@ -109,6 +141,7 @@ def main():
         page('/'+s,t,t+' for Robot Review Hub.',f'<div class="wrap page prose"><h1>{e(t)}</h1>{md({"body":b})}</div>')
     lead=next((x for x in news[:12] if x.get('lead')),news[0]); rest=[x for x in news if x is not lead]
     home=f'<div class="wrap"><article class="lead"><div><a class="kicker" href="/category/{lead["category"]}">{e(lead["cat"])}</a><h1><a style="text-decoration:none" href="{lead["url"]}">{e(lead["title"])}</a></h1></div><div><p class="dek">{e(lead["dek"])}</p><p class="meta">{when(lead)}</p></div></article>'
+    home+=f'<section class="section latest-videos">{head("Latest Robot Videos","/videos","All videos")}<div class="video-grid">'+''.join(facade(VIDS[i]) for i in LIB['home'])+'</div></section>'
     top=[x for s in ('fcc-robot-rule','best-robot-vacuums','robots-you-can-buy-now','robot-lawn-mowers') for x in gui if x['slug']==s]
     home+=f'<div class="home-cols"><section class="section">{head("Latest","/latest","All stories")}<div class="feed">{"".join(map(story,rest[:8]))}</div></section><section class="section">{head("Buying help","/guides","All guides")}<div class="feed">{"".join(map(story,top))}</div></section></div>'
     home+=f'<section class="section">{head("Robot profiles","/robots","All robots")}<div class="card-grid three">'+''.join(rcard(x) for s in ('1x-neo','tesla-optimus','unitree-g1','agility-digit','boston-dynamics-atlas','unitree-go2') for x in rob if x['slug']==s)+'</div></section>'
