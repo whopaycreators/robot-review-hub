@@ -139,7 +139,7 @@ def main():
     for s in ('about','standards','privacy','terms'):
         t,b=open(os.path.join(ROOT,'content','pages',s+'.md'),encoding='utf-8').read().split('\n',1)
         page('/'+s,t,t+' for Robot Review Hub.',f'<div class="wrap page prose"><h1>{e(t)}</h1>{md({"body":b})}</div>')
-    lead=next((x for x in news[:12] if x.get('lead')),news[0]); rest=[x for x in news if x is not lead]
+    lead=next((x for x in news if x.get('lead')),news[0]); rest=[x for x in news if x is not lead]
     home=f'<div class="wrap"><article class="lead"><div><a class="kicker" href="/category/{lead["category"]}">{e(lead["cat"])}</a><h1><a style="text-decoration:none" href="{lead["url"]}">{e(lead["title"])}</a></h1></div><div><p class="dek">{e(lead["dek"])}</p><p class="meta">{when(lead)}</p></div></article>'
     home+=f'<section class="section latest-videos">{head("Latest Robot Videos","/videos","All videos")}<div class="video-grid">'+''.join(facade(VIDS[i]) for i in LIB['home'])+'</div></section>'
     top=[x for s in ('fcc-robot-rule','best-robot-vacuums','robots-you-can-buy-now','robot-lawn-mowers') for x in gui if x['slug']==s]
